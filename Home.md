@@ -1,5 +1,6 @@
-Welcome to the ShadeOS wiki!
-
+<h1 align=center>
+ ShadeOS Wiki
+</h1>
 
 |      **_Table of contents:_**        |
 | ------------------------------------ |
