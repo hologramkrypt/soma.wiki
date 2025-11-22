@@ -1,4 +1,4 @@
-## The Arch Linux installation guide:
+## Installing Arch:
 
 
 * Download ISO from the [official arch linux website](https://archlinux.org/).
@@ -10,11 +10,8 @@
 > If you have a hard wired connection, continue on. See [Network Configuration](#Network-configuration) if you're using WiFi.
 
 1. Run `archinstall`.
- 2. Choose your install configuration. See [recommended install configuration]().
+ 2. Choose your install configuration. See [recommended install configuration](https://github.com/hologramkrypt/sol/wiki/Configuration).
  3. See [Configuration](https://github.com/hologramkrypt/sol/wiki/Configuration).
-
-
-
 
 ***
 
