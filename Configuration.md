@@ -11,10 +11,10 @@
 
 #### Github/Git setup
 
-Fedora:  
+_Fedora_:  
 `sudo dnf install git`
 
-Arch:  
+_Arch_:  
 `sudo pacman -S git`
 
 > *Replace placeholders with your details*:
@@ -24,15 +24,15 @@ Arch:
 
 `ssh-keygen -t ed25519 -C "your.email@example.com"`
 
-> Your private key will now be present within: ***~/.ssh/id_ed25519***
+> _Your private key will now be present within: ***~/.ssh/id_ed25519***_
 
-##### Start your terminal and enter:
+##### **Start your terminal and enter:**
 `eval "$(ssh-agent -s)"'
 'ssh-add ~/.ssh/id_ed25519`
 
-##### Copy your public key to your clipboard:
+##### **Copy your public key to your clipboard:**
 `cat ~/.ssh/id_ed25519.pub`
-##### Link to github
+##### **Link to github**
 >
 	1. Navigate to Settings > SSH and GPG Keys > New SSH Key
 	2. Paste your public key.
@@ -48,7 +48,7 @@ Arch:
 
 ***
 
-#### Connect to the internet
+#### **Connect to the internet**
 
 > At the root prompt, run:
 > 
