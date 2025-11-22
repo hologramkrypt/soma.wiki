@@ -13,4 +13,3 @@
  2. Set your preferences here. See [recommended install configuration](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration).
  3. Further configuration information located [here](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration).
 
-***
