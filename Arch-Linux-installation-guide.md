@@ -43,6 +43,6 @@ During the arch linux install, you need a stable internet connection. Most error
 > `exit`  
 > `ping -c 3 archlinux.org` (verify connection)
 
-***
-
 During the arch install, I would recommend choosing [NetworkManager](https://wiki.archlinux.org/title/NetworkManager) for your network protocol.
+
+***
