@@ -10,7 +10,7 @@
 > If you have a hard wired connection, continue on. See [Network Configuration](#Network-configuration) if you're using WiFi.
 
 1. Run `archinstall`.
- 2. Choose your install configuration. See [recommended install configuration](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration).
+ 2. Set your preferences here. See [recommended install configuration](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration).
  3. See [Configuration](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration).
 
 ***
