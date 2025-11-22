@@ -1,10 +1,10 @@
 <p1 align=center>
 
-### Table of contents:
-
-* [Recommended Installation config](#Recommended-Installation-Configuration)
-* [Git/Github setup](#Github/Git-setup)
-* [Network configuration](#Connect-to-the-internet)
+|      **_Table of contents:_**        |
+| ------------------------------------ |
+|       [Recommended Installation Configuration](#Recommended-Installation-Configuration)        |
+|       [Git/Github setup](#Github/Git-setup)        |
+|       [Network configuration](#Connect-to-the-internet)        |
 
 </p1>
 
