@@ -1,1 +1,74 @@
-#### Configuration Guide
+<p1 align=center>
+
+### Table of contents:
+
+* [Git/Github setup](#Github/Git-setup)
+* [Network configuration](#Connect-to-the-internet)
+
+</p1>
+
+***
+
+#### Github/Git setup
+
+Fedora:  
+`sudo dnf install git`
+
+Arch:  
+`sudo pacman -S git`
+
+> *Replace placeholders with your details*:
+
+`git config --global user.name "Your Full Name"`  
+`git config --global user.email "your.email@example.com"`
+
+`ssh-keygen -t ed25519 -C "your.email@example.com"`
+
+> Your private key will now be present within: ***~/.ssh/id_ed25519***
+
+##### Start your terminal and enter:
+`eval "$(ssh-agent -s)"'
+'ssh-add ~/.ssh/id_ed25519`
+
+##### Copy your public key to your clipboard:
+`cat ~/.ssh/id_ed25519.pub`
+##### Link to github
+>
+	1. Navigate to Settings > SSH and GPG Keys > New SSH Key
+	2. Paste your public key.
+
+##### Test the SSH connection:
+`ssh -T git@github.com`
+
+##### Clone a repo to verify: 
+`git clone git@github.com:username/repository.git`
+
+##### Make this persistent within your terminal:
+
+
+***
+
+#### Connect to the internet
+
+> At the root prompt, run:
+> 
+> `systemctl restart iwd`  
+> `iwctl`
+> 
+> Inside iwctl:
+> 
+> `device list` (note your wireless device, e.g., wlan0)  
+> `station wlan0 scan`  
+> `station wlan0 get-networks`  
+> `station wlan0 connect "<SSID>"` (enter passphrase if prompted)
+> 
+> Exit iwctl, then:
+> 
+> `exit`  
+> `ping -c 3 archlinux.org` (verify connection)
+
+> During the arch install, I would recommend using [NetworkManager](https://wiki.archlinux.org/title/NetworkManager) for your network protocol.
+
+***
+
+
