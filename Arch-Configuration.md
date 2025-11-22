@@ -12,7 +12,20 @@
 
 #### Recommended Installation Configuration
 
+`archinstall` is a helper library which automates the installation of [Arch Linux](https://wiki.archlinux.org/title/Arch_Linux). Below are the recommended variables to choose for the best user experience.
 
+|  |  |
+|--|--|
+| Archinstall language | * |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 ***
 
 #### Github/Git setup
