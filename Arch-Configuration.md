@@ -5,7 +5,7 @@
 |       [Recommended Installation Configuration](#Recommended-Installation-Configuration)        |
 |       [Drive configuration](#Drive-Configuration)        |
 |       [Git/Github setup](#Github/Git-setup)        |
-|       [Network configuration](#Connect-to-the-internet)        |
+|       [Network configuration](#Connecting-to-the-internet)        |
 
 
 </p1>
@@ -112,7 +112,7 @@
 
 ***
 
-#### **Connect to the internet**
+#### **Connecting to the internet**
 
 > * At the root prompt, run:
 > 
