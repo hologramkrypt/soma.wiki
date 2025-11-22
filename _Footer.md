@@ -18,9 +18,8 @@
 ![Top Languages Card](https://github-readme-stats.vercel.app/api/top-langs/?username=hologramkrypt&layout=compact&theme=dark)
 <!-- markdownlint-restore -->
 <!-- prettier-ignore-end -->
-
 </h3>
 
 <p align="center">
-    Built in the graveyard // <strong>hologramkrypt</strong> \\ |  saturni
+    Built in the graveyard // <strong>hologramkrypt</strong> \\ |  ShadeOS
 </p>
