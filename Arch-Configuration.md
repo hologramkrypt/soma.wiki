@@ -3,8 +3,10 @@
 |      **_Table of contents:_**        |
 | ------------------------------------ |
 |       [Recommended Installation Configuration](#Recommended-Installation-Configuration)        |
+|       [Drive configuration](#Drive-Configuration)        |
 |       [Git/Github setup](#Github/Git-setup)        |
 |       [Network configuration](#Connect-to-the-internet)        |
+
 
 </p1>
 
