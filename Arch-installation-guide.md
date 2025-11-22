@@ -12,4 +12,6 @@
 1. Run `archinstall`.
  2. Set your preferences. See [recommended install configuration](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration).
  3. Further configuration information located [here](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration).
+ 4. You've successfully installed Arch!
+
 
