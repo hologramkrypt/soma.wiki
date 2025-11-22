@@ -20,7 +20,7 @@
 
 ### Getting things set up:
 
-###### Network Configuration:
+#### Network Configuration:
 
 During the arch linux install, you need a stable internet connection. Most errors during installation stem from this small problem.
 
