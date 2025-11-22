@@ -16,17 +16,32 @@
 
 |  |  |
 |--|--|
-| Archinstall language | * |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Archinstall language | **USER_DEFINED* |
+| Keyboard Layout      | **USER_DEFINED* |
+| Mirror Region        | **USER_DEFINED* |
+| Locale_Language      | **USER_DEFINED* |
+| Drives               | See [Drive Configuration](#Drive-Configuration) |
+| Bootloader           | _**Grub**_ |
+| Swap                 | _**True**_ |
+| Hostname             | **USER_DEFINED* |
+| Root Password        | **USER_DEFINED* |
+| User Account         | **USER_DEFINED* |
+| Profile              | _**Desktop > Hyprland**_ |
+| Audio                | _**PulseAudio**_ |
+| Kernels              | _**Linux**_ |
+| Additional Packages  | **USER_DEFINED* |
+| Network Configuration| _**NetworkManager**_ |
+| Timezone             | **USER_DEFINED* |
+| Automatic Time Sync  | True |
+
 ***
+
+#### Drive Configuration
+
+
+
+***
+
 
 #### Github/Git setup
 
