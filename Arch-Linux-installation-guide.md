@@ -20,29 +20,5 @@
 
 ## Getting things set up:
 
-#### Network Configuration:
-
-During the arch linux install, you need a stable internet connection. Most errors during installation stem from this small problem.
-
-###### Connect to the internet
-
-> At the root prompt, run:
-> 
-> `systemctl restart iwd`  
-> `iwctl`
-> 
-> Inside iwctl:
-> 
-> `device list` (note your wireless device, e.g., wlan0)  
-> `station wlan0 scan`  
-> `station wlan0 get-networks`  
-> `station wlan0 connect "<SSID>"` (enter passphrase if prompted)
-> 
-> Exit iwctl, then:
-> 
-> `exit`  
-> `ping -c 3 archlinux.org` (verify connection)
-
-During the arch install, I would recommend choosing [NetworkManager](https://wiki.archlinux.org/title/NetworkManager) for your network protocol.
 
 ***
