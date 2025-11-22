@@ -36,7 +36,7 @@
 | Timezone             | **USER_DEFINED* |
 | Automatic Time Sync  | True |
 
-> Keep the rest of the items as default and finally hit _**save configuration > Save all**_ > _**save**_ to /home.
+> Keep the rest of the items as default and finally hit _**Save Configuration > Save all**_ > _**Save**_ to /home.
 
 ***
 
