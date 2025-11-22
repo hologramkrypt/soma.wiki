@@ -11,7 +11,7 @@
 
 1. Run `archinstall`.
  2. Choose your install configuration. See [recommended install configuration]().
- 3. See [Configuration](github.com/hologramkrypt/sol/wiki/Configuration).
+ 3. See [Configuration](/sol/wiki/Configuration).
 
 
 
