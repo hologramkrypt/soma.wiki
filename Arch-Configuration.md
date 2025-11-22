@@ -41,7 +41,7 @@
 
 > `cat ~/.ssh/id_ed25519.pub`
 
->  * **Link to github**
+>  * **Link to [github](https://github.com/)**
 >
 > 	1. Navigate to Settings > SSH and GPG Keys > New SSH Key
 > 	2. Paste your public key.
