@@ -9,7 +9,7 @@
  4. Boot using the flashdrive.
 ```
 
-> If you have a hard wired connection, continue on. See Network Configuration if you're using WiFi.
+> If you have a hard wired connection, continue on. See [Network Configuration](#Network-configuration) if you're using WiFi.
 
 ```
 1. Run `*archinstall*`.
@@ -35,7 +35,7 @@
 
 ###### Network Configuration:
 
-During the \[arch linux install\](#The Arch Linux installation process:), you need a stable internet connection. Most errors during installation stem from this small problem.
+During the arch linux install, you need a stable internet connection. Most errors during installation stem from this small problem.
 
 ### Connect to the internet
 
