@@ -1,4 +1,4 @@
-### The Arch Linux installation guide:
+## The Arch Linux installation guide:
 
 
 * Download ISO from the [official arch linux website](https://archlinux.org/).
@@ -18,7 +18,7 @@
 
 ***
 
-### Getting things set up:
+## Getting things set up:
 
 #### Network Configuration:
 
