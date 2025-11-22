@@ -36,6 +36,8 @@
 | Timezone             | **USER_DEFINED* |
 | Automatic Time Sync  | True |
 
+> Keep the rest of the items as default and finally hit save configuration > Save all > save to /home.
+
 ***
 
 #### Drive Configuration
