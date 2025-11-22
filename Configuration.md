@@ -11,58 +11,63 @@
 
 #### Github/Git setup
 
-_Fedora_:  
-`sudo dnf install git`
+> _Fedora_:  
+> `sudo dnf install git`
 
-_Arch_:  
-`sudo pacman -S git`
+> _Arch_:  
+> `sudo pacman -S git`
 
-> *Replace placeholders with your details*:
+>  * *Replace placeholders with your details*:
 
-`git config --global user.name "Your Full Name"`  
-`git config --global user.email "your.email@example.com"`
+> `git config --global user.name "Your Full Name"`  
+> `git config --global user.email "your.email@example.com"`
 
-`ssh-keygen -t ed25519 -C "your.email@example.com"`
+> `ssh-keygen -t ed25519 -C "your.email@example.com"`
 
-> _Your private key will now be present within: ***~/.ssh/id_ed25519***_
+>  * _Your private key will now be present within: ***~/.ssh/id_ed25519***_
 
-##### **Start your terminal and enter:**
-`eval "$(ssh-agent -s)"'
-'ssh-add ~/.ssh/id_ed25519`
+>  * **Start your terminal and enter:**
 
-##### **Copy your public key to your clipboard:**
-`cat ~/.ssh/id_ed25519.pub`
-##### **Link to github**
+>  `eval "$(ssh-agent -s)"'
+>  'ssh-add ~/.ssh/id_ed25519`
+
+>  * **Copy your public key to your clipboard:**
+
+> `cat ~/.ssh/id_ed25519.pub`
+
+>  * **Link to github**
 >
-	1. Navigate to Settings > SSH and GPG Keys > New SSH Key
-	2. Paste your public key.
+> 	1. Navigate to Settings > SSH and GPG Keys > New SSH Key
+> 	2. Paste your public key.
 
-##### Test the SSH connection:
-`ssh -T git@github.com`
+>  * ** Test the SSH connection:**
 
-##### Clone a repo to verify: 
-`git clone git@github.com:username/repository.git`
+> `ssh -T git@github.com`
 
-##### Make this persistent within your terminal:
+>  Clone a repo to verify: 
+
+> `git clone git@github.com:username/repository.git`
+
+>  Make this persistent within your terminal:
 
 
 ***
 
 #### **Connect to the internet**
 
-> At the root prompt, run:
+> * At the root prompt, run:
 > 
 > `systemctl restart iwd`  
 > `iwctl`
 > 
-> Inside iwctl:
+> * Inside iwctl:
 > 
 > `device list` (note your wireless device, e.g., wlan0)  
 > `station wlan0 scan`  
 > `station wlan0 get-networks`  
 > `station wlan0 connect "<SSID>"` (enter passphrase if prompted)
 > 
-> Exit iwctl, then:
+> * Exit iwctl, then:
 > 
 > `exit`  
 > `ping -c 3 archlinux.org` (verify connection)
