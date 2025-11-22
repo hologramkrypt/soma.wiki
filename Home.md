@@ -5,3 +5,4 @@ Welcome to the sol wiki!
 | ------------------------------------ |
 |       [Arch Install](https://github.com/hologramkrypt/sol/wiki/Arch-installation-guide)        |
 |       [Configuration](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration)        |
+|       [Dotfiles](https://github.com/hologramkrypt/sol/wiki/Dotfiles)        |
