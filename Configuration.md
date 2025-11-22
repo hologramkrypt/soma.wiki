@@ -2,10 +2,16 @@
 
 ### Table of contents:
 
+* [Recommended Installation config](#Recommended-Installation-Configuration)
 * [Git/Github setup](#Github/Git-setup)
 * [Network configuration](#Connect-to-the-internet)
 
 </p1>
+
+***
+
+#### Recommended Installation Configuration
+
 
 ***
 
