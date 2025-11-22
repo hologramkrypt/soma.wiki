@@ -14,8 +14,3 @@
  3. Further configuration information located [here](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration).
 
 ***
-
-## Getting things set up:
-
-
-***
