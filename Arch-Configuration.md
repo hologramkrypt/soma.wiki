@@ -36,13 +36,34 @@
 | Timezone             | **USER_DEFINED* |
 | Automatic Time Sync  | True |
 
-> Keep the rest of the items as default and finally hit _**Save Configuration > Save all**_ > _**Save**_ to /home.
+* Keep the rest of the items as default and finally hit _**Save Configuration > Save all**_ > _**Save**_ to /home.
 
 ***
 
 #### Drive Configuration
 
+> I recommend making 2 partitions on your drive. One is _boot_, and the other is _root_. 
 
+##### Boot partition
+
+```
+*       type is fat32
+*       start at 3MB
+*       ends at 203MB
+*       mountpoint = /boot [via menu option: assign mount point for a partition]
+*       boot = True [via menu option: Mark/unmark a partition as bootable]
+*       Wipe = True [via menu option: Mark/unmark a partition to be formatted]
+```
+
+##### Root partition
+
+```
+*     type is ext4
+*     start at 206MB
+*     ends: 100%
+*     mountpoint = / [via menu option: assign mount point for a partition]
+*     Wipe = True [via menu option: Mark/unmark a partition to be formatted]
+```
 
 ***
 
