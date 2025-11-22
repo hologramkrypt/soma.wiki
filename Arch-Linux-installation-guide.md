@@ -7,7 +7,7 @@
 * Boot using the flashdrive.
 
 
-> If you have a hard wired connection, continue on. See [Network Configuration](#Network-configuration) if you're using WiFi.
+> If you have a hard wired connection, continue on. See [Network Configuration](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration#connecting-to-the-internet) if you're using WiFi.
 
 1. Run `archinstall`.
  2. Set your preferences here. See [recommended install configuration](https://github.com/hologramkrypt/sol/wiki/Arch-Configuration).
