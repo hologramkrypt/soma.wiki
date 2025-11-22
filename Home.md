@@ -1,4 +1,4 @@
-Welcome to the sol wiki!
+Welcome to the ShadeOS wiki!
 
 
 |      **_Table of contents:_**        |
