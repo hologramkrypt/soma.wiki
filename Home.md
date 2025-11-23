@@ -28,6 +28,7 @@
 
 
 ***
+ <h3 align=center>
 
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/t/hologramkrypt/soma?style=for-the-badge&color=blue)
 ![GitHub last commit](https://img.shields.io/github/last-commit/hologramkrypt/soma?style=for-the-badge&color=green)
@@ -39,3 +40,5 @@
 ![GitHub watchers](https://img.shields.io/github/watchers/hologramkrypt/soma?style=for-the-badge&color=pink)
 ![GitHub contributors](https://img.shields.io/github/contributors/hologramkrypt/soma?style=for-the-badge&color=teal)
 ![GitHub top language](https://img.shields.io/github/languages/top/hologramkrypt/soma?style=for-the-badge&color=indigo)
+
+</h3>
