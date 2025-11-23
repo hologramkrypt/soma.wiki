@@ -10,7 +10,9 @@ Soma for Arch Wiki
 | [⤵️ Features](#features) |
 
 ### Features
+
 <details><summary>Rofi menus:</summary>
+<p> </p>
 
 <div align="center">
 
@@ -19,11 +21,11 @@ Soma for Arch Wiki
   <tr>
     <td align="center">
       <strong>App Menu</strong><br>
-      <img width="450" alt="appmenu" src="https://github.com/user-attachments/assets/4f6ed64a-c725-44f1-b76b-b95ad4b8d8ab" />
+      <img width="400" height="300" alt="appmenu" src="https://github.com/user-attachments/assets/4f6ed64a-c725-44f1-b76b-b95ad4b8d8ab" />
     </td>
     <td align="center">
       <strong>Power Menu</strong><br>
-      <img width="450" alt="powermenu" src="https://github.com/user-attachments/assets/8330486f-08b2-4d81-bdbd-89d6d89d1cbe" />
+      <img width="400" alt="powermenu" src="https://github.com/user-attachments/assets/8330486f-08b2-4d81-bdbd-89d6d89d1cbe" />
     </td>
   </tr>
 </table>
@@ -41,6 +43,30 @@ Soma for Arch Wiki
     </td>
   </tr>
 </table>
+
+</div>
+</details>
+
+<details><summary>NeoVim:</summary>
+
+<p> </p>
+
+<div align="center">
+
+<!-- Row 1 -->
+<table>
+  <tr>
+    <td align="center">
+      <strong>Sleek Neovim theme</strong><br>
+      <img width="1280" height="350" alt="Screenshot_2025-11-23_01 22 51" src="https://github.com/user-attachments/assets/0a6b8ae3-bfef-43dd-8d28-f1ad2613b5ee" />
+    </td>
+    <td align="center">
+      <strong>Lazyvim integration</strong><br>
+<img width="1280" height="350" alt="Screenshot_2025-11-23_01 22 01" src="https://github.com/user-attachments/assets/1b380446-b097-4c81-821b-84c20550cfc7" />
+    </td>
+  </tr>
+</table>
+
 
 </div>
 </details>
