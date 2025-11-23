@@ -2,6 +2,8 @@
 Soma for Arch Wiki
 </h1>
 
+<div align="center">
+
 | **_Table of contents:_** |
 | ------------------------------------ |
 | [↗️ Arch Install](https://github.com/hologramkrypt/soma/wiki/Arch-installation-guide) |
@@ -9,10 +11,16 @@ Soma for Arch Wiki
 | [↗️ Dotfiles](https://github.com/hologramkrypt/soma/wiki/Dotfiles) |
 | [⤵️ Features](#features) |
 
+</div>
+
 ### Features
 
 <details><summary>Rofi menus:</summary>
 <p> </p>
+
+> configuration files are located within `~/.config/rofi.`
+
+> in `~/.config/hypr/defaults/scripts/` there is a script to change the layout and style on the fly. They are bound to `SUPER + O` and `SUPER + CTRL + O`  
 
 <div align="center">
 
@@ -66,9 +74,10 @@ Soma for Arch Wiki
     </td>
   </tr>
 </table>
-
-
 </div>
+
+
+
 </details>
 
 ---
