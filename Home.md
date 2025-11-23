@@ -20,7 +20,7 @@ Soma for Arch Wiki
 
 > configuration files are located within `~/.config/rofi`.
 
-> in `~/.config/hypr/defaults/scripts/` there is a script to change the layout and style on the fly. They are bound to `SUPER + O` and `SUPER + CTRL + O`  
+> in `~/.config/hypr/defaults/scripts/` there is a script to change the style on the fly. This is bound to `SUPER + I`
 
 <div align="center">
 
