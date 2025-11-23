@@ -29,7 +29,7 @@ Soma for Arch Wiki
   <tr>
     <td align="center">
       <strong>App Menu</strong><br>
-      <img width="400" height="300" alt="appmenu" src="https://github.com/user-attachments/assets/4f6ed64a-c725-44f1-b76b-b95ad4b8d8ab" />
+      <img width="300" alt="appmenu" src="https://github.com/user-attachments/assets/4f6ed64a-c725-44f1-b76b-b95ad4b8d8ab" />
     </td>
     <td align="center">
       <strong>Power Menu</strong><br>
