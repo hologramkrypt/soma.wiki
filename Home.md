@@ -17,15 +17,14 @@
 > App Menu
  <img width="300" height="260" alt="appmenu" src="https://github.com/user-attachments/assets/4f6ed64a-c725-44f1-b76b-b95ad4b8d8ab" />
 
-> Wallpaper Selector 
- <img width="1000" height="260" alt="wallpaperselecter" src="https://github.com/user-attachments/assets/aed50cf2-2a57-438d-89be-76966acf55cc" />
-
 > Power Menu
  <img width="450" height="300" alt="powermenu" src="https://github.com/user-attachments/assets/8330486f-08b2-4d81-bdbd-89d6d89d1cbe" />
 
+> Wallpaper Selector 
+ <img width="1000" height="260" alt="wallpaperselecter" src="https://github.com/user-attachments/assets/aed50cf2-2a57-438d-89be-76966acf55cc" />
+
 > Emoji Menu 
  <img width="450" height="300" alt="emojimenu" src="https://github.com/user-attachments/assets/a308cd9b-e5a9-4413-ae6c-12556aa61f94" />
-
 
 
 ***
