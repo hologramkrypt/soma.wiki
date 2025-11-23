@@ -18,7 +18,7 @@ Soma for Arch Wiki
 <details><summary>Rofi menus:</summary>
 <p> </p>
 
-> configuration files are located within `~/.config/rofi.`
+> configuration files are located within `~/.config/rofi`.
 
 > in `~/.config/hypr/defaults/scripts/` there is a script to change the layout and style on the fly. They are bound to `SUPER + O` and `SUPER + CTRL + O`  
 
@@ -53,11 +53,55 @@ Soma for Arch Wiki
 </table>
 
 </div>
+
+
+```
+
+rofi/
+├── 0-shared-fonts.rasi
+├── colors.rasi
+├── config.rasi
+├── config-Animations.rasi
+├── config-calc.rasi
+├── config-clipboard.rasi
+├── config-edit.rasi
+├── config-emoji.rasi
+├── config-keybinds.rasi
+├── config-Monitors.rasi
+├── config-rofi-theme.rasi
+├── config-wallpaper.rasi
+├── config-wallpaper-effect.rasi
+├── config-waybar-layout.rasi
+├── config-waybar-style.rasi
+├── config-zsh-theme.rasi
+├── colors/
+│   ├── adapta.rasi
+│   ├── arc.rasi
+│   ├── catppuccin.rasi
+│   ├── dracula.rasi
+│   ├── gruvbox.rasi
+│   ├── nord.rasi
+│   ├── onedark.rasi
+│   ├── solarized.rasi
+│   ├── tokyonight.rasi
+│   ├── wallust-rofi.rasi
+│   └── ...
+├── scripts/
+│   ├── Powermenu.sh
+│   └── ...
+└── themes/
+    ├── soma.rasi
+    └── ...
+
+```
+
 </details>
 
 <details><summary>NeoVim:</summary>
 
 <p> </p>
+
+> configuration files are located in `~/.config/neovim`.
 
 <div align="center">
 
