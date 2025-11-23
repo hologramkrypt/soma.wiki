@@ -1,5 +1,5 @@
 <h1 align=center>
- ShadeOS Wiki
+ Soma for Arch Wiki
 
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/t/hologramkrypt/soma?style=for-the-badge&color=blue)
 ![GitHub last commit](https://img.shields.io/github/last-commit/hologramkrypt/soma?style=for-the-badge&color=green)
