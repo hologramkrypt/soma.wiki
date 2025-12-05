@@ -1,15 +1,16 @@
 # This is a page for recommended apps and tools.
 
+<details><summary> Home Media </summary>
+
+> Note: More info can be found on the [homelab](https://github.com/hologramkrypt/homelab/wiki) wiki.
+
 ### Media Servers
 - Plex
 - Jellyfin
 - Emby
 
-<details><summary> Home Media </summary>
-
 ### Media Sourcing
 
-> Note: More info can be found on the [homelab](https://github.com/hologramkrypt/homelab/wiki) wiki.
 - Soulseek
 - Nicotine+
 - qBittorrent
