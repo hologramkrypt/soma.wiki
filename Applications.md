@@ -6,6 +6,8 @@
 - Emby
 
 ### Media Sourcing
+
+> Note: More info can be found on the [homelab](https://github.com/hologramkrypt/homelab/wiki) wiki.
 - Soulseek
 - Nicotine+
 - qBittorrent
