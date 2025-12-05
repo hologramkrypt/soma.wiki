@@ -18,6 +18,7 @@
 - Strawberry
 - Clementine
 - foobar2000 (wine)
+- MPD (RMCP)
 
 ### Video Players
 
@@ -57,7 +58,7 @@
 ### Utility
 
 - Timeshift
-- 
+
 
 
 
