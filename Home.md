@@ -15,7 +15,7 @@ Soma for Arch Wiki
 
 ## Features
 
-<details><summary>_**Rofi menus**_</summary>
+<details><summary>Rofi menus</summary>
 <p> </p>
 
 > configuration files are located within `~/.config/rofi`.
@@ -97,7 +97,7 @@ rofi/
 
 </details>
 
-<details><summary>_**NeoVim**_</summary>
+<details><summary>Neovim</summary>
 
 <p> </p>
 
